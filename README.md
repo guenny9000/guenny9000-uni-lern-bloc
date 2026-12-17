@@ -2,6 +2,8 @@
 
 > **Aktueller Gesamtauftrag (2026-12-03):** [V91 / AGATHON / MAX-BEST – Gesamt-Lern- und Betriebsblock](learning-blocks/V91_MAX_BEST_GESAMT-LERNBLOCK_2026-12-03.md). Dieser Block bündelt Zielbild, reale Repository-Landschaft, Eigeninitiative, Code-Ausführung, GitHub-Workflow, Freigaben, Sicherheitsgrenzen, Diagramme, Nachweise und reale Wirkung. Bestehende Spezial- und Historienblöcke bleiben als ergänzende Quellen erhalten.
 
+> **Ergänzender Wissensblock (2026-12-18):** [V91 – Dorfwissen: Nahrung, Natur und Handwerk](learning-blocks/V91_LERNBLOCK_DORFWISSEN_NAHRUNG_NATUR_HANDWERK_2026-12-18.md). Reine Wissensdokumentation; keine Änderung am laufenden Betrieb.
+
 ---
 
 **Ziel:** Alle erreichbaren Repositories von `guenny9000` unabhängig prüfen lassen. Gesucht sind echte Fehler, vorhandene Fähigkeiten, nachweisbarer Hardwarezugriff, bereits vorliegende Messungen und sinnvolle Optimierungen. Nicht blind zustimmen und nichts nur aus Dateinamen oder Statusmeldungen ableiten.

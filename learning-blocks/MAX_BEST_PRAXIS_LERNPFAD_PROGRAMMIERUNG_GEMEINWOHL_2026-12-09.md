@@ -119,6 +119,29 @@ Jeder Lernblock folgt demselben einfachen Ablauf:
 
 Für jede Fallstudie müssen Primärquellen, Datum, betroffene Gruppe, Exposition, Vergleichsmaßstab und Unsicherheit genannt werden. Kritik ist zulässig; pauschale Behauptungen ohne Beleg sind es nicht.
 
+### Ergänzung zu L9 – Sport, Bewegung und Gesundheitsschutz
+
+**Leitgedanke:** Körperliche Aktivität ist grundsätzlich gesundheitsfördernd. Das Verletzungsrisiko hängt jedoch unter anderem von Sportart, Kontaktintensität, Trainingsumfang, Technik, Entwicklungsstand, Erholung und medizinischen Voraussetzungen ab. Die Analogie zur Medizin dient der Risikokompetenz: Belastung braucht eine passende Dosis und Beobachtung; Sport ist deshalb aber nicht pauschal mit einer Arzneimitteltherapie gleichzusetzen.
+
+- **Aufklärung vor Teilnahme:** typische akute und langfristige Risiken der jeweiligen Sportart verständlich erklären – einschließlich Kopfverletzungen, Gelenk- und Bandverletzungen, Knochenverletzungen, Überlastung, Hitze, Dehydrierung und psychischer Überforderung, soweit sie für die Sportart relevant sind.
+- **Jugendschutz:** biologische Entwicklung und individuelle Belastbarkeit berücksichtigen; altersgerechte Technik und Kraftentwicklung, abwechslungsreiche Bewegung, ausreichende Pausen und Schlaf fördern. Übermäßige Trainings- und Wettkampflasten sowie erzwungene frühe Spezialisierung vermeiden.
+- **Schmerz und Krankheit ernst nehmen:** Kinder und Jugendliche dürfen nicht unter Schmerzen oder vor vollständiger medizinisch geeigneter Erholung in Training oder Wettkampf gedrängt werden. Verdacht auf Gehirnerschütterung oder schwere Verletzung führt zur Herausnahme aus dem Spiel und fachlicher Abklärung; Rückkehr nach medizinisch geeigneten Kriterien, nicht nach Tabellenstand oder Termindruck.
+- **Freiwilligkeit und Selbstbestimmung:** Verletzungen melden zu können darf weder zu Benachteiligung noch zum Verlust von Anerkennung führen. Trainer, Eltern, Vereine und Verbände müssen eine Kultur schaffen, in der Pausen und medizinische Hilfe akzeptiert werden.
+- **Einfache Gesundheitskontrollen:** Nicht jeder benötigt digitale Geräte oder Laborwerte. Je nach Alter, Vorgeschichte, Sportart und Beschwerden können Anamnese, Symptome, Blutdruck, Ruhepuls und sportmedizinische Untersuchung sinnvoll sein. Blutwerte sind nur bei konkreter medizinischer Fragestellung angezeigt; unauffällige Werte schließen Verletzungsrisiken nicht aus.
+- **Unabhängige medizinische Verantwortung:** medizinische Entscheidungen müssen sich am Wohl der Sportlerin oder des Sportlers orientieren. Trainer, Verein, Sponsor und Spielplan dürfen eine medizinische Freigabe nicht ersetzen oder beeinflussen.
+- **Regeln und Prävention:** Kontakt- und Schutzregeln, altersgerechte Wettkampfformate, Techniktraining, geeignetes Schutzmaterial und evidenzbasierte Präventionsprogramme regelmäßig prüfen und anpassen.
+- **Langfristiger Erfolg:** neben Siegen und Rekorden auch Verletzungshäufigkeit je 1.000 Trainings- und Wettkampfstunden, Schwere und Ausfalltage, Wiederverletzungen, Erholungsdauer, Wohlbefinden und freiwilligen Verbleib im Sport beobachten. Kennzahlen dürfen keine Anreize schaffen, Verletzungen zu verschweigen.
+- **Unterhaltung und Verantwortung:** Berichterstattung und Veranstalter sollen schwere Verletzungen nicht als erstrebenswerten Showeffekt darstellen. Zuschauerinteressen dürfen nicht pauschal unterstellt werden; Regeln und wirtschaftliche Anreize sind anhand ihrer tatsächlichen Folgen zu bewerten.
+
+**Praxisaufgabe:** Für zwei unterschiedliche Sportarten eine verständliche Risiko- und Schutzkarte erstellen: typische Belastungen, mögliche Verletzungen, Präventionsregeln, Erholungsanforderungen, Warnzeichen, medizinische Anlaufstelle und Kriterien für die sichere Rückkehr. Keine Sportart pauschal verurteilen; Risiken nach Altersgruppe und tatsächlicher Exposition unterscheiden.
+
+**Quellen für den Lernblock:**
+- WHO, *Guidelines on physical activity and sedentary behaviour* (2020): https://www.who.int/publications/i/item/9789240015128
+- IOC Consensus Statement, *International Olympic Committee consensus statement on youth athletic development* (2015): https://bjsm.bmj.com/content/49/13/843
+- IOC Consensus Statement, *Elite youth athletes competing at the Olympic Games: essentials to a healthy, safe and sustainable paradigm* (2024): https://bjsm.bmj.com/content/58/17/946
+
+Die WHO empfiehlt Kindern und Jugendlichen im Durchschnitt mindestens 60 Minuten moderate bis intensive, überwiegend aerobe Bewegung pro Tag und muskel- sowie knochenstärkende Aktivitäten an mindestens drei Tagen pro Woche. Das ist eine allgemeine Bewegungsleitlinie, keine Aufforderung zu täglichem Hochleistungstraining oder zu riskantem Wettkampfsport. Die IOC-Konsenspapiere betonen altersgerechte Belastung, Variation, ausreichende Erholung und den Vorrang der Gesundheit vor Wettkampfdruck.
+
 ### L10 – Frieden, Freiheit und verantwortliche Zusammenarbeit
 - Konflikte früh erkennen und gewaltfreie Lösungen fördern.
 - Menschenrechte, Würde, Privatsphäre und freie Gewissensentscheidung achten.
